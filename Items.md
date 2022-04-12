@@ -1,6 +1,6 @@
 # Items
 
 ## Consumable
-Pig Polymorph
-Soul Shears
-Vial
+* Pig Polymorph
+* Soul Shears
+* Vial
